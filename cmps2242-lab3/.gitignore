@@ -1,0 +1,14 @@
+# Go binaries
+*.exe
+*.out
+*.app
+*.dll
+*.so
+*.dylib
+
+# Build output
+bin/
+
+# OS files
+.DS_Store
+Thumbs.db
